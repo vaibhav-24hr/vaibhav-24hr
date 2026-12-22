@@ -4,7 +4,7 @@
       python scripts/gen_profile.py
 -->
 
-<p align="center"><img src="assets/stage/hero.svg" width="100%" alt="Vaibhav Adesara, Software Engineer. 644 commits, 25 stars, 25 public repos." /></p>
+<p align="center"><img src="assets/stage/hero.svg" width="100%" alt="Vaibhav Adesara, Software Engineer. 649 commits, 25 stars, 25 public repos." /></p>
 
 <p align="center"><img src="assets/stage/about.svg" width="100%" alt="Software Engineer based in Vancouver specializing in full-stack architecture &amp; AI integrations. Currently Student Research Assistant at Langara College (ARC) migrating digital archives. Previously at SoluSoft Corporation building enterprise fraud detection platforms processing 10K+ cases daily." /></p>
 
